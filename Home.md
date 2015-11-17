@@ -2,7 +2,7 @@ Documentación módulo Redsys TPV Magento
 
 #### Configuración administración Magento
 
-1. Accedemos a nuestro panel de Magento
+1. [Accedemos a nuestro panel de Magento](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Configuraci%C3%B3n-admin-Magento)
 
 2. Continue...
 

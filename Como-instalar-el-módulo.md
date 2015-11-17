@@ -25,3 +25,15 @@ En tu FTP abre el proyecto donde quieres instalar el módulo y sigue los siguien
 6.- En la ruta de tu proyecto **lib** copia la carpeta del módulo llamada **Redsys** que se encuentra en la misma ruta en el módulo.
 
 [[images/lib.png]]
+
+### Limpiar Caché
+
+Es muy importante que después de instalarlo limpies la caché de tu sitio para que el módulo funcione, para ello sigue estos pasos:
+
+1.- Desde el admin de tu sitio en el menú superior ve a **System > Cache Management**
+
+[[images/limpiarCache.png]]
+
+2.- Una vez dentro presiona el botón **"Flush Magento Cache"**
+
+[[images/flushCache.png]]

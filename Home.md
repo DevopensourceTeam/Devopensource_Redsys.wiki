@@ -1,6 +1,6 @@
 Documentación módulo Redsys TPV Magento
 
-**OJO:la versión de esta documentación es de 0.1.0 del módulo** 
+**OJO: Documentación actualizada a la versión de 0.1.1 del módulo** 
 
 #### Instalación y configuración en Magento
 

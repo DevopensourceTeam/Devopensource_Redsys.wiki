@@ -1,6 +1,6 @@
 ### Ir a Payment Methods (Métodos de pago)
 
-En el menú del admin de Magento accederemos a System > Configuration, una vez dentro buscamos en el sidebar izquierdo el menú Sales(Ventas) y dentro de este menú accederemos a Payment Methods (Métodos de pago).
+En el menú del admin de Magento accederemos a **System > Configuration**, una vez dentro buscamos en el sidebar izquierdo el menú **Sales(Ventas)** y dentro de este menú accederemos a **Payment Methods (Métodos de pago).**
 
 ### Pestañas a configurar
 

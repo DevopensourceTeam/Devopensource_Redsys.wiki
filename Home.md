@@ -1,5 +1,7 @@
 Documentación módulo Redsys TPV Magento
 
+**OJO:la versión de esta documentación es de 0.1.0 del módulo** 
+
 #### Instalación y configuración en Magento
 
 1. [Instalamos el módulo](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Como-instalar-el-m%C3%B3dulo)

@@ -1,10 +1,12 @@
 Documentación módulo Redsys TPV Magento
 
-#### Configuración administración Magento
+#### Instalación y configuración en Magento
 
-1. [Accedemos a nuestro panel de Magento](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Configuraci%C3%B3n-admin-Magento)
+1. [Instalamos el módulo](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Como-instalar-el-m%C3%B3dulo)
 
-2. Continue...
+2. [Accedemos a nuestro panel de Magento](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Configuraci%C3%B3n-admin-Magento)
+
+3. [Cambios y mejoras] (https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Cambios-y-Mejoras)
 
 #### Histórico de cambios documentación (change log)
 

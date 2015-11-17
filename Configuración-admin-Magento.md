@@ -8,6 +8,8 @@ En el menú del admin de Magento accederemos a System > Configuration, una vez d
 
 Elegimos el pais que necesitemos para el TPV
 
+[[images/configurationLanguage.png]]
+
 #### 2. Devopensource.com Redsys TPV | Pago con tarjeta
 
 Rellenamos los campos que describimos seguidamente:
@@ -30,3 +32,5 @@ Rellenamos los campos que describimos seguidamente:
 * **Descripción método de pago:** Texto descriptivo acerda del método de pago que aparecerá al seleccionar el método de pago por TPV.
 * **Recuperar Carrito:** Selecciona "Yes" para recuperar el carrito si el pago falla.
 * **Url Callback:** Introduce la siguiente url -> {{secure_base_url}}redsys/index/callback
+
+[[images/ConfigurationSystemMagentoAdmin.png]]

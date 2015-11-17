@@ -10,4 +10,6 @@ Elegimos el pais que necesitemos para el TPV
 
 #### 2. Redsys | Pago con tarjeta
 
-Rellenamos los campos tal y como los vemos a continuación en la captura poniendo especial atención en el número de comercio(FUC), en la clave secreta de encriptación y en la Url del Comercio.
+Rellenamos los campos que describimos seguidamente:
+
+* **Habilitado:** Seleccionaremos "Yes" para que nuestro módulo aparezca en el checkout.

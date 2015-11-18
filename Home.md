@@ -4,7 +4,7 @@ Documentación módulo Redsys TPV Magento
 
 #### Instalación y configuración en Magento
 
-1. Gestión previa claves SHA256 a Redsys
+1. petición previa claves SHA256 a Redsys
 
 #### Instalación y configuración en Magento
 

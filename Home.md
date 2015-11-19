@@ -2,9 +2,9 @@ Documentación módulo Redsys TPV Magento
 
 **OJO: Documentación actualizada a la versión de 0.1.1 del módulo** 
 
-#### Instalación y configuración en Magento
+#### ¿Que necesito antes de la instalación?
 
-1. petición previa claves SHA256 a Redsys
+1. Pedir las claves SHA256 a Redsys
 
 #### Instalación y configuración en Magento
 
@@ -16,7 +16,12 @@ Documentación módulo Redsys TPV Magento
 
 4. [Cambios y mejoras] (https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Cambios-y-Mejoras)
 
+#### Seguimiento del estado del pedido
+
+1. [Diagrama de flujo de estados de pedido](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Diagrama-de-flujo-de-estados-de-pedido)
+
 #### Histórico de cambios documentación (change log)
 
 * Documentación campos administrador (17/11/2015)
 * Petición información a Redsys (nuevas claves) (17/11/2015)
+* Diagrama de flujo de estados de pedido (19/11/2015)

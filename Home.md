@@ -20,9 +20,11 @@ Documentación módulo Redsys TPV Magento
 
 1. [Diagrama de flujo de estados de pedido](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Diagrama-de-flujo-de-estados-de-pedido)
 
-#### ¿Como testeo el módulo?
+#### Probando el módulo...
 
 1. [Tarjetas de crédito de prueba](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Tarjetas-de-cr%C3%A9dito-de-pruebas)
+
+2. [Códigos de error de TPV](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/C%C3%B3digos-de-error-de-TPV)
 
 #### Histórico de cambios documentación (change log)
 

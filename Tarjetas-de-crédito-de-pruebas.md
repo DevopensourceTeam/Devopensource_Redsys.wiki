@@ -7,7 +7,7 @@ Servired: (Caja Madrid, La Caixa, CajaMar, Banco Sabadell, Barclays, Caja Labola
     * cvv: **285**
     * CIP: **123456**
 
-  2. Nº Tarjeta Denegada: ** 1111111111111117**
+  2. Nº Tarjeta Denegada: **1111111111111117**
    * Fecha cad: **12/20**
 
 **_NOTA: La tarjeta denegada es para probar la recuperación de carrito al fallar el pago por TPV_**

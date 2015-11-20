@@ -69,6 +69,26 @@ _NOTA: Para facilitar la búsqueda del error, estos están ordenados por número
 * **SIS0084:** El valor de Ds_Merchant_Conciliation es nulo.
 * **SIS0085:** El valor de Ds_Merchant_Conciliation no es numérico.
 * **SIS0086:** El valor de Ds_Merchant_Conciliation no ocupa 6 posiciones.
+* **SIS0089:** El valor de Ds_Merchant_ExpiryDate no ocupa 4 posiciones.
+* **SIS0092:** El valor de Ds_Merchant_ExpiryDate es nulo.
+* **SIS0093:** Tarjeta no encontrada en la tabla de rangos.
+* **SIS0094:** La tarjeta no fue autenticada como 3D Secure.
+* **SIS0097:** Valor del campo Ds_Merchant_CComercio no válido.
+* **SIS0098:** Valor del campo Ds_Merchant_CVentana no válido.
+* **SIS0112:** Error El tipo de transacción especificado en Ds_Merchant_Transaction_Type no esta permitido.
+* **SIS0113:** Excepción producida en el servlet de operaciones.
+* **SIS0114:** Error, se ha llamado con un GET en lugar de un POST.
+* **SIS0115:** Error no existe operación sobre la que realizar el pago de la cuota.
+* **SIS0116:** La operación sobre la que se desea pagar una cuota no es una operación válida.
+* **SIS0117:** La operación sobre la que se desea pagar una cuota no está autorizada.
+* **SIS0118:** Se ha excedido el importe total de las cuotas.
+* **SIS0119:** Valor del campo Ds_Merchant_DateFrecuency no válido.
+* **SIS0120:** Valor del campo Ds_Merchant_ChargeExpiryDate no válido.
+* **SIS0121:** Valor del campo Ds_Merchant_SumTotal no válido.
+* **SIS0122:** Valor del campo Ds_Merchant_DateFrecuency o no Ds_Merchant_SumTotal tiene formato incorrecto.
+* **SIS0123:** Se ha excedido la fecha tope para realizar transacciones.
+* **SIS0124:** No ha transcurrido la frecuencia mínima en un pago recurrente sucesivo.
+* **SIS0131:** _Error no documentado_.
 * **SIS0298:** El comercio no permite realizar operaciones de Tarjeta en Archivo.
 * **SIS0319:** El comercio no pertenece al grupo especificado en Ds_Merchant_Group.
 * **SIS0321:** La referencia indicada en Ds_Merchant_Identifier no está asociada al

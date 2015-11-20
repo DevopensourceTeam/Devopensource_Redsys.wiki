@@ -1,3 +1,11 @@
+Para ver el código de error generado en la pasarela de TPV clickamos con el botón derecho del raton sobre el mensaje de error **"No se puede realizar la operación"** y vamos a inspeccionar elemento: 
+
+[[images/inspeccionar-elemento.png]]
+
+Esto nos abrirá una nueva ventana en la pantalla donde estamos y podremos ver el código de error clickando en la flecha que hay a la izquierda en la etiqueta **p**: 
+
+[[images/ver-codigo_error.png]]
+
 _NOTA: Para facilitar la búsqueda del error, estos están ordenados por número de menor a mayor._
 
 * **SIS0298:** El comercio no permite realizar operaciones de Tarjeta en Archivo.

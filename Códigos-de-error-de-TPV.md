@@ -2,12 +2,73 @@ Para ver el código de error generado en la pasarela de TPV clickamos con el bot
 
 [[images/inspeccionar-elemento.png]]
 
-Esto nos abrirá una nueva ventana en la pantalla donde estamos y podremos ver el código de error clickando en la flecha que hay a la izquierda en la etiqueta **p**: 
+Esto nos abrirá una nueva ventana (normalmente en la parte de abajo) en la pantalla donde estamos y podremos ver el código de error clickando en la flecha que hay a la izquierda en la etiqueta **p**: 
 
 [[images/ver-codigo_error.png]]
 
 _NOTA: Para facilitar la búsqueda del error, estos están ordenados por número de menor a mayor._
 
+* **SIS0007:** Error al desmontar el XML de entrada o error producido al acceder mediante un sistema de firma antiguo teniendo configurado el tipo de clave HMAC SHA256.
+* **SIS0008:** Error falta Ds_Merchant_MerchantCode.
+* **SIS0009:** Error de formato en Ds_Merchant_MerchantCode.
+* **SIS0010:** Error falta Ds_Merchant_Terminal.
+* **SIS0011:** Error de formato en Ds_Merchant_Terminal.
+* **SIS0014:** Error de formato en Ds_Merchant_Order.
+* **SIS0015:** Error falta Ds_Merchant_Currency.
+* **SIS0016:** Error de formato en Ds_Merchant_Currency.
+* **SIS0017:** Error no se admiten operaciones en pesetas.
+* **SIS0018:** Error falta Ds_Merchant_Amount.
+* **SIS0019:** Error de formato en Ds_Merchant_Amount.
+* **SIS0020:** Error falta Ds_Merchant_MerchantSignature.
+* **SIS0021:** Error la Ds_Merchant_MerchantSignature viene vacía MS.
+* **SIS0022:** Error de formato en Ds_Merchant_TransactionType.
+* **SIS0023:** Error Ds_Merchant_TransactionType desconocido.
+* **SIS0024:** Error Ds_Merchant_ConsumerLanguage tiene mas de 3 posiciones.
+* **SIS0025:** Error de formato en Ds_Merchant_ConsumerLanguage.
+* **SIS0026:** Error No existe el comercio / terminal enviado.
+* **SIS0027:** Error Moneda enviada por el comercio es diferente a la que tiene asignada para ese terminal.
+* **SIS0028:** Error Comercio / terminal está dado de baja.
+* **SIS0030:** Error en un pago con tarjeta ha llegado un tipo de operación que no es ni pago ni preautorización.
+* **SIS0031:** Método de pago no definido.
+* **SIS0033:** Error en un pago con móvil ha llegado un tipo de operación que no es ni pago ni preautorización.
+* **SIS0034:** Error de acceso a la Base de Datos.
+* **SIS0037:** El número de teléfono no es válido.
+* **SIS0038:** Error en java.
+* **SIS0040:** Error el comercio / terminal no tiene ningún método de pago asignado.
+* **SIS0041:** Error en el cálculo de la HASH de datos del comercio.
+* **SIS0042:** La firma enviada no es correcta.
+* **SIS0043:** Error al realizar la notificación on-line.
+* **SIS0046:** El bin de la tarjeta no está dado de alta.
+* **SIS0051:** Error número de pedido repetido.
+* **SIS0054:** Error no existe operación sobre la que realizar la devolución.
+* **SIS0055:** Error existe más de un pago con el mismo número de pedido.
+* **SIS0056:** La operación sobre la que se desea devolver no está autorizada.
+* **SIS0057:** El importe a devolver supera el permitido.
+* **SIS0058:** Inconsistencia de datos, en la validación de una confirmación.
+* **SIS0059:** Error no existe operación sobre la que realizar la confirmación.
+* **SIS0060:** Ya existe una confirmación asociada a la preautorización.
+* **SIS0061:** La preautorización sobre la que se desea confirmar no está autorizada.
+* **SIS0062:** El importe a confirmar supera el permitido.
+* **SIS0063:** Error. Número de tarjeta no disponible.
+* **SIS0064:** Error. El número de tarjeta no puede tener más de 19 posiciones.
+* **SIS0065:** Error. El número de tarjeta no es numérico.
+* **SIS0066:** Error. Mes de caducidad no disponible.
+* **SIS0067:** Error. El mes de la caducidad no es numérico.
+* **SIS0068:** Error. El mes de la caducidad no es válido.
+* **SIS0069:** Error. Año de caducidad no disponible.
+* **SIS0070:** Error. El Año de la caducidad no es numérico.
+* **SIS0071:** Tarjeta caducada.
+* **SIS0072:** Operación no anulable.
+* **SIS0074:** Error falta Ds_Merchant_Order.
+* **SIS0075:** Error el Ds_Merchant_Order tiene menos de 4 posiciones o más de 12.
+* **SIS0076:** Error el Ds_Merchant_Order no tiene las cuatro primeras posiciones numéricas.
+* **SIS0077:** Error el Ds_Merchant_Order no tiene las cuatro primeras posiciones numéricas. No se utiliza.
+* **SIS0078:** Método de pago no disponible.
+* **SIS0079:** Método de pago no disponible.
+* **SIS0081:** La sesión es nueva, se han perdido los datos almacenados.
+* **SIS0084:** El valor de Ds_Merchant_Conciliation es nulo.
+* **SIS0085:** El valor de Ds_Merchant_Conciliation no es numérico.
+* **SIS0086:** El valor de Ds_Merchant_Conciliation no ocupa 6 posiciones.
 * **SIS0298:** El comercio no permite realizar operaciones de Tarjeta en Archivo.
 * **SIS0319:** El comercio no pertenece al grupo especificado en Ds_Merchant_Group.
 * **SIS0321:** La referencia indicada en Ds_Merchant_Identifier no está asociada al

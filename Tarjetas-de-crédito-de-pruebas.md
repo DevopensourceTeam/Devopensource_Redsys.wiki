@@ -10,4 +10,4 @@ Servired: (Caja Madrid, La Caixa, CajaMar, Banco Sabadell, Barclays, Caja Labola
   2. Nº Tarjeta Denegada: ** 1111111111111117**
    * Fecha cad: **12/20**
 
-**_NOTA: Esta tarjeta es para probar la recuperación de carrito al fallar el pago por TPV_**
+**_NOTA: La tarjeta denegada es para probar la recuperación de carrito al fallar el pago por TPV_**

@@ -89,6 +89,39 @@ _NOTA: Para facilitar la búsqueda del error, estos están ordenados por número
 * **SIS0123:** Se ha excedido la fecha tope para realizar transacciones.
 * **SIS0124:** No ha transcurrido la frecuencia mínima en un pago recurrente sucesivo.
 * **SIS0131:** _Error no documentado_.
+* **SIS0132:** La fecha de Confirmación de Autorización no puede superar en más de 7 días a la de Preautorización.
+* **SIS0133:** La fecha de Confirmación de Autenticación no puede superar en más de 45 días a la de Autenticación Previa.
+* **SIS0139:** Error el pago recurrente inicial está duplicado.
+* **SIS0142:** Tiempo excedido para el pago.
+* **SIS0197:** Error al obtener los datos de cesta de la compra en operación tipo pasarela.
+* **SIS0198:** Error el importe supera el límite permitido para el comercio.
+* **SIS0199:** Error el número de operaciones supera el límite permitido para el comercio.
+* **SIS0200:** Error el importe acumulado supera el límite permitido para el comercio.
+* **SIS0214:** El comercio no admite devoluciones.
+* **SIS0216:** Error Ds_Merchant_CVV2 tiene más de 3 posiciones.
+* **SIS0217:** Error de formato en Ds_Merchant_CVV2.
+* **SIS0218:** El comercio no permite operaciones seguras por la entrada/operaciones.
+* **SIS0219:** Error el número de operaciones de la tarjeta supera el límite permitido para el comercio.
+* **SIS0220:** Error el importe acumulado de la tarjeta supera el límite permitido para el comercio.
+* **SIS0221:** Error el CVV2 es obligatorio.
+* **SIS0222:** Ya existe una anulación asociada a la preautorización.
+* **SIS0223:** La preautorización que se desea anular no está autorizada.
+* **SIS0224:** El comercio no permite anulaciones por no tener firma ampliada.
+* **SIS0225:** Error no existe operación sobre la que realizar la anulación.
+* **SIS0226:** Inconsistencia de datos, en la validación de una anulación.
+* **SIS0227:** Valor del campo Ds_Merchant_TransactionDate no válido.
+* **SIS0229:** No existe el código de pago aplazado solicitado.
+* **SIS0252:** El comercio no permite el envío de tarjeta.
+* **SIS0253:** La tarjeta no cumple el check-digit.
+* **SIS0254:** El número de operaciones de la IP supera el límite permitido por el comercio.
+* **SIS0255:** El importe acumulado por la IP supera el límite permitido por el comercio.
+* **SIS0256:** El comercio no puede realizar preautorizaciones.
+* **SIS0257:** Esta tarjeta no permite operativa de preautorizaciones.
+* **SIS0258:** Inconsistencia de datos, en la validación de una confirmación.
+* **SIS0261:** Operación detenida por superar el control de restricciones en la entrada al SIS.
+* **SIS0270:** El comercio no puede realizar autorizaciones en diferido.
+* **SIS0274:** Tipo de operación desconocida o no permitida por esta entrada al SIS.
+* **SIS0274:** Tipo de operación desconocida o no permitida por esta entrada al SIS.
 * **SIS0298:** El comercio no permite realizar operaciones de Tarjeta en Archivo.
 * **SIS0319:** El comercio no pertenece al grupo especificado en Ds_Merchant_Group.
 * **SIS0321:** La referencia indicada en Ds_Merchant_Identifier no está asociada al

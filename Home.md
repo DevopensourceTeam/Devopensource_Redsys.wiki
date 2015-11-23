@@ -32,3 +32,4 @@ Documentación módulo Redsys TPV Magento
 * Petición información a Redsys (nuevas claves) (17/11/2015)
 * Diagrama de flujo de estados de pedido (19/11/2015)
 * Tarjetas de crédito de pruebas (19/11/2015)
+* Códigos de error de TPV (23/11/2015)

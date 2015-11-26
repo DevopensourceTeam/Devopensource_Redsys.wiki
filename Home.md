@@ -2,6 +2,10 @@ Documentación módulo Redsys TPV Magento
 
 **OJO: Documentación actualizada a la versión de 0.1.6 del módulo** 
 
+#### Modificación necesaria para versiones 0.1.5 o anteriores
+
+1. [Modificaciones](https://github.com/DevopensourceTeam/Devopensource_Redsys/wiki/Cambiar-de-local-a-community-(solo-para-versiones-0.1.5-y-anteriores))
+
 #### ¿Que necesito antes de la instalación?
 
 1. Pedir las claves SHA256 a Redsys

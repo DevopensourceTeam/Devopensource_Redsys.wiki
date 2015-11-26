@@ -1,6 +1,6 @@
 **_OJO: Deberás seguir estos pasos SOLO si has descargado una versión 0.1.5 o anterior_**
 
-Con el afán de que el módulo llegue a la gran mayoría de gente que lo necesite hemos pensado que también debería estar en Magento Connect (lo estará muy pronto), lo que nos obliga a hacer unas modificaciones que os vamos a explicar a continuación:
+Con el afán de que el módulo llegue a la gran mayoría de gente que lo necesite hemos pensado que también debería estar en Magento Connect (lo estará muy pronto), lo que nos obliga a hacer unas sencillas modificaciones que os vamos a explicar a continuación:
 
 1. Localizamos la carpeta **Devopensource** que se encuentra en **app/code/local.**            
 [[images/appCodeLocal.png]]

@@ -2,7 +2,7 @@
 
 En tu FTP abre el proyecto donde quieres instalar el módulo y sigue los siguientes pasos:
 
-1.- En la ruta de tu proyecto **app/code/local** copia la carpeta del módulo llamada **Devopensource** que se encuentra en la misma ruta en el módulo.
+1.- En la ruta de tu proyecto **app/code/community** copia la carpeta del módulo llamada **Devopensource** que se encuentra en la misma ruta en el módulo.
 
 [[images/appCodeLocal.png]]
 

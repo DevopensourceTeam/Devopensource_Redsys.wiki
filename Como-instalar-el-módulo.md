@@ -4,7 +4,7 @@ En tu FTP abre el proyecto donde quieres instalar el módulo y sigue los siguien
 
 1.- En la ruta de tu proyecto **app/code/community** copia la carpeta del módulo llamada **Devopensource** que se encuentra en la misma ruta en el módulo.
 
-[[images/appCodeLocal.png]]
+[[images/community.png]]
 
 2.- En la ruta de tu proyecto **app/design/frontend/base/default/template** copia la carpeta del módulo llamada **redsys** que se encuentra en la misma ruta en el módulo.
 

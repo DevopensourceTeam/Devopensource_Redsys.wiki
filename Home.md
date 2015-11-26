@@ -1,6 +1,6 @@
 Documentación módulo Redsys TPV Magento
 
-**OJO: Documentación actualizada a la versión de 0.1.3 del módulo** 
+**OJO: Documentación actualizada a la versión de 0.1.6 del módulo** 
 
 #### ¿Que necesito antes de la instalación?
 

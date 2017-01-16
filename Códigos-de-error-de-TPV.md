@@ -8,6 +8,44 @@ Esto nos abrirá una nueva ventana (normalmente en la parte de abajo) en la pant
 
 _NOTA: Para facilitar la búsqueda del error, estos están ordenados por número de menor a mayor._
 
+* **0101:** Tarjeta Caducada.
+* **0102:** Tarjeta en excepción transitoria o bajo sospecha de fraude.
+* **0104:** Operación no permitida para esa tarjeta o terminal.
+* **0106:** Intentos de PIN excedidos.
+* **0116:** Disponible Insuficiente.
+* **0118:** Tarjeta no Registrada.
+* **0125:** Tarjeta no efectiva.
+* **0129:** Código de seguridad (CVV2/CVC2) incorrecto.
+* **0180:** Tarjeta ajena al servicio.
+* **0184:** Error en la autenticación del titular.
+* **0190:** Denegación sin especificar motivo.
+* **0191:** Fecha de caducidad errónea.
+* **0202:** Tarjeta en excepción transitoria o bajo sospecha de fraude con retirada de tarjeta.
+* **0904:** Comercio no registrado en FUC.
+* **0909:** Error de sistema.
+* **0912:** Emisor no disponible.
+* **0913:** Pedido repetido.
+* **0944:** Sesión Incorrecta.
+* **0950:** Operación de devolución no permitida.
+* **9064:** Número de posiciones de la tarjeta incorrecto.
+* **9078:** No existe método de pago válido para esa tarjeta.
+* **9093:** Tarjeta no existente.
+* **9094:** Rechazo servidores internacionales.
+* **9104:** Comercio con “titular seguro” y titular sin clave de compra segura.
+* **9218:** El comercio no permite op. seguras por entrada /operaciones.
+* **9253:** Tarjeta no cumple el check-digit.
+* **9256:** El comercio no puede realizar preautorizaciones.
+* **9257:** Esta tarjeta no permite operativa de preautorizaciones.
+* **9261:** Operación detenida por superar el control de restricciones en la entrada al SIS.
+* **9912:** Emisor no disponible.
+* **9913:** Error en la confirmación que el comercio envía al TPV Virtual (solo aplicable en la opción de sincronización SOAP).
+* **9914:** Confirmación “KO” del comercio (solo aplicable en la opción de sincronización SOAP).
+* **9915:** A petición del usuario se ha cancelado el pago.
+* **9928:** Anulación de autorización en diferido realizada por el SIS (proceso batch).
+* **9929:** Anulación de autorización en diferido realizada por el comercio.
+* **9997:** Se está procesando otra transacción en SIS con la misma tarjeta.
+* **9998:** Operación en proceso de solicitud de datos de tarjeta.
+* **9999:** Operación que ha sido redirigida al emisor a autenticar.
 * **SIS0007:** Error al desmontar el XML de entrada o error producido al acceder mediante un sistema de firma antiguo teniendo configurado el tipo de clave HMAC SHA256.
 * **SIS0008:** Error falta Ds_Merchant_MerchantCode.
 * **SIS0009:** Error de formato en Ds_Merchant_MerchantCode.
@@ -63,7 +101,7 @@ _NOTA: Para facilitar la búsqueda del error, estos están ordenados por número
 * **SIS0075:** Error el Ds_Merchant_Order tiene menos de 4 posiciones o más de 12.
 * **SIS0076:** Error el Ds_Merchant_Order no tiene las cuatro primeras posiciones numéricas.
 * **SIS0077:** Error el Ds_Merchant_Order no tiene las cuatro primeras posiciones numéricas. No se utiliza.
-* **SIS0078:** Método de pago no disponible.
+* **SIS0078:** Método de pago no disponible para su tarjeta.
 * **SIS0079:** Método de pago no disponible.
 * **SIS0081:** La sesión es nueva, se han perdido los datos almacenados.
 * **SIS0084:** El valor de Ds_Merchant_Conciliation es nulo.
@@ -118,10 +156,11 @@ _NOTA: Para facilitar la búsqueda del error, estos están ordenados por número
 * **SIS0256:** El comercio no puede realizar preautorizaciones.
 * **SIS0257:** Esta tarjeta no permite operativa de preautorizaciones.
 * **SIS0258:** Inconsistencia de datos, en la validación de una confirmación.
-* **SIS0261:** Operación detenida por superar el control de restricciones en la entrada al SIS.
+* **SIS0261:** Operación detenida por superar el control de restricciones en la entrada al TPV Virtual.
 * **SIS0270:** El comercio no puede realizar autorizaciones en diferido.
-* **SIS0274:** Tipo de operación desconocida o no permitida por esta entrada al SIS.
-* **SIS0274:** Tipo de operación desconocida o no permitida por esta entrada al SIS.
+* **SIS0274:** Tipo de operación desconocida o no permitida por esta entrada al TPV Virtual.
+* **SIS0296:** Error al validar los datos de la Operación de Tarjeta en Archivo Inicial.
+* **SIS0297:** Número de operaciones sucesivas de Tarjeta en Archivo superado.
 * **SIS0298:** El comercio no permite realizar operaciones de Tarjeta en Archivo.
 * **SIS0319:** El comercio no pertenece al grupo especificado en Ds_Merchant_Group.
 * **SIS0321:** La referencia indicada en Ds_Merchant_Identifier no está asociada al
